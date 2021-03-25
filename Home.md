@@ -12,3 +12,8 @@ command line, then stdin is converted to stdout.
 	-v, --verbose	Display verbose output.
 	-V, --version	Displays version information.
 	-w, --windows	Convert to Windows line endings.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
